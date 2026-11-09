@@ -7,4 +7,7 @@
     <integer name="max_depth_blur_radius">11</integer>
 
     <dimen name="max_depth_blur_radius_enhanced">15dp</dimen>
+
+    <!-- Whether to enable blur during app open/close transition animations -->
+    <bool name="config_enableLauncherBlur">false</bool>
 </resources>
